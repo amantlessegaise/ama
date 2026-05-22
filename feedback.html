@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Leave feedback for Thompson Arts — share your experience with a commissioned portrait."/>
+  <title>Feedback — Thompson Arts</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- SVG SPRITE -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="ico-arrow-r"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="ico-x"        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="ico-up"       viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></symbol>
+  <symbol id="ico-star"     viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="ico-heart"    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></symbol>
+  <symbol id="ico-check-c"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></symbol>
+  <symbol id="ico-fb"       viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></symbol>
+  <symbol id="ico-ig"       viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+  <symbol id="ico-phone"    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.6 19.79 19.79 0 01.22 2 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.66-.66a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></symbol>
+  <symbol id="ico-mail"     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+</svg>
+
+<!-- NAV -->
+<nav class="navbar solid" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Thompson Arts home">
+      <span class="logo-main">THOMPSON<span>.</span></span>
+      <span class="logo-sub">Arts &amp; Portraits</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="feedback.html" class="active">Feedback</a></li>
+      <li><a href="pricing.html" class="nav-cta">Order Now</a></li>
+    </ul>
+    <button class="ham" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" role="dialog" aria-label="Navigation">
+  <button class="mob-close" aria-label="Close menu"><svg width="28" height="28"><use href="#ico-x"/></svg></button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="contact.html">Contact</a>
+  <a href="feedback.html">Feedback</a>
+</div>
+
+<main class="fade-in">
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" aria-label="Page header">
+    <div class="ph-inner">
+      <span class="section-label">Your Voice</span>
+      <h1>Share Your Feedback</h1>
+      <p>Your thoughts help Thompson grow and improve. Every review is read with gratitude.</p>
+    </div>
+  </section>
+
+  <!-- FEEDBACK SECTION -->
+  <section class="section fb-sec" aria-label="Feedback form">
+    <div class="container">
+      <div class="fb-wrap">
+
+        <!-- Mini testimonial strip -->
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:48px">
+          <div style="background:var(--white);border:1px solid var(--border);border-radius:4px;padding:20px;text-align:center;box-shadow:var(--shadow-s)">
+            <div style="color:var(--accent);display:flex;justify-content:center;gap:3px;margin-bottom:10px">
+              <svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg>
+            </div>
+            <p style="font-size:.78rem;color:var(--text-muted);font-family:var(--font-s);font-style:italic;line-height:1.6">"Absolutely stunning work"</p>
+            <p style="font-size:.7rem;color:rgba(0,0,0,.3);margin-top:8px">— Tebogo S.</p>
+          </div>
+          <div style="background:var(--white);border:1px solid var(--border);border-radius:4px;padding:20px;text-align:center;box-shadow:var(--shadow-s)">
+            <div style="color:var(--accent);display:flex;justify-content:center;gap:3px;margin-bottom:10px">
+              <svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg>
+            </div>
+            <p style="font-size:.78rem;color:var(--text-muted);font-family:var(--font-s);font-style:italic;line-height:1.6">"Brought tears to our family"</p>
+            <p style="font-size:.7rem;color:rgba(0,0,0,.3);margin-top:8px">— Kefilwe M.</p>
+          </div>
+          <div style="background:var(--white);border:1px solid var(--border);border-radius:4px;padding:20px;text-align:center;box-shadow:var(--shadow-s)">
+            <div style="color:var(--accent);display:flex;justify-content:center;gap:3px;margin-bottom:10px">
+              <svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg><svg width="13" height="13"><use href="#ico-star"/></svg>
+            </div>
+            <p style="font-size:.78rem;color:var(--text-muted);font-family:var(--font-s);font-style:italic;line-height:1.6">"Most talked-about piece we own"</p>
+            <p style="font-size:.7rem;color:rgba(0,0,0,.3);margin-top:8px">— Lesego P.</p>
+          </div>
+        </div>
+
+        <!-- Feedback form card -->
+        <div class="fb-card">
+          <span class="section-label">Your Experience</span>
+          <h2>Leave a Review</h2>
+          <p>Had a portrait commissioned? We'd love to hear what you thought.</p>
+
+          <form id="fb-form" novalidate aria-label="Feedback form">
+
+            <div class="fg">
+              <label class="flbl" for="fn">Your Name *</label>
+              <input class="finp" type="text" id="fn" name="name" placeholder="Your full name" autocomplete="name" required/>
+              <span class="ferr" role="alert"></span>
+            </div>
+
+            <div class="fg">
+              <label class="flbl" for="fe">Email Address *</label>
+              <input class="finp" type="email" id="fe" name="email" placeholder="your@email.com" autocomplete="email" required/>
+              <span class="ferr" role="alert"></span>
+            </div>
+
+            <div class="fg">
+              <label class="flbl" for="fp">Portrait Type (optional)</label>
+              <select class="finp" id="fp" name="portrait_type">
+                <option value="">Select the type of artwork</option>
+                <option value="charcoal">Charcoal Portrait</option>
+                <option value="colour">Colour Portrait</option>
+                <option value="abstract">Abstract Portrait</option>
+                <option value="canvas">Canvas Painting</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="fg">
+              <label class="flbl">Overall Rating</label>
+              <div class="star-row" role="group" aria-label="Rate from 1 to 5 stars">
+                <span class="star" role="button" tabindex="0" aria-label="1 star">&#9733;</span>
+                <span class="star" role="button" tabindex="0" aria-label="2 stars">&#9733;</span>
+                <span class="star" role="button" tabindex="0" aria-label="3 stars">&#9733;</span>
+                <span class="star" role="button" tabindex="0" aria-label="4 stars">&#9733;</span>
+                <span class="star" role="button" tabindex="0" aria-label="5 stars">&#9733;</span>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label class="flbl" for="fm">Your Feedback *</label>
+              <textarea class="finp" id="fm" name="message" placeholder="Share your experience — what did you love about your portrait? Would you recommend Thompson Arts?" required style="min-height:160px"></textarea>
+              <span class="ferr" role="alert"></span>
+            </div>
+
+            <div class="fg">
+              <label class="flbl" for="fr">Would you recommend Thompson Arts?</label>
+              <select class="finp" id="fr" name="recommend">
+                <option value="">Select an option</option>
+                <option value="definitely">Definitely Yes!</option>
+                <option value="yes">Yes</option>
+                <option value="maybe">Maybe</option>
+                <option value="no">No</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:.9rem">
+              Submit Feedback <svg width="16" height="16"><use href="#ico-arrow-r"/></svg>
+            </button>
+
+          </form>
+
+          <!-- Success state -->
+          <div id="fb-succ" class="succ" aria-live="polite">
+            <div class="succ-ico"><svg width="64" height="64"><use href="#ico-check-c"/></svg></div>
+            <h3>Thank You for Your Feedback!</h3>
+            <p>Your review means the world to Thompson. It helps improve the craft and lets others know what to expect from a Thompson Arts commission.</p>
+            <div style="margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+              <a href="gallery.html" class="btn btn-primary">View Gallery <svg width="16" height="16"><use href="#ico-arrow-r"/></svg></a>
+              <a href="index.html" class="btn btn-outline">Back to Home</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Social alternative -->
+        <div style="margin-top:28px;background:var(--white);border:1px solid var(--border);border-radius:4px;padding:28px 32px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;box-shadow:var(--shadow-s)">
+          <div style="flex:1;min-width:240px">
+            <p style="font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:6px">Prefer Social Media?</p>
+            <p style="font-size:.88rem;color:var(--text-muted)">Share your portrait on Instagram or Facebook and tag <strong style="color:var(--text)">@thompson_sandiee</strong> — Thompson loves seeing portraits in their new homes!</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-shrink:0">
+            <a href="https://www.instagram.com/thompson_sandiee" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <svg width="16" height="16"><use href="#ico-ig"/></svg> Instagram
+            </a>
+            <a href="https://www.facebook.com/Thompsons-ARTs-108137114096878/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <svg width="16" height="16"><use href="#ico-fb"/></svg> Facebook
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" aria-label="Site footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="foot-logo-main">THOMPSON<span>.</span></span>
+        <span class="foot-logo-sub">Arts &amp; Portraits</span>
+        <p>Hand-crafted portrait art from Botswana. Charcoal, colour, abstract — every piece made with passion.</p>
+      </div>
+      <div class="foot-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li><li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li><li><a href="feedback.html">Feedback</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Services</h4><ul>
+        <li><a href="gallery.html">Charcoal Portraits</a></li>
+        <li><a href="gallery.html">Colour Portraits</a></li>
+        <li><a href="gallery.html">Abstract Art</a></li>
+        <li><a href="gallery.html">Canvas Paintings</a></li>
+        <li><a href="pricing.html">Commission a Portrait</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Connect</h4>
+        <div class="foot-soc">
+          <a href="https://www.facebook.com/Thompsons-ARTs-108137114096878/" target="_blank" rel="noopener noreferrer" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-fb"/></svg> Facebook</a>
+          <a href="https://www.instagram.com/thompson_sandiee" target="_blank" rel="noopener noreferrer" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-ig"/></svg> @thompson_sandiee</a>
+          <a href="tel:+26774730404" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-phone"/></svg> +267 74 730 404</a>
+          <a href="mailto:oreemetsesandiethompson99@gmail.com" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-mail"/></svg> Email Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p class="foot-copy">&copy; 2025 <span>Thompson Arts</span>. All rights reserved.</p>
+      <p class="foot-copy">Crafted with care in Botswana</p>
+    </div>
+  </div>
+</footer>
+
+<button class="btt" aria-label="Back to top"><svg width="20" height="20"><use href="#ico-up"/></svg></button>
+<script src="script.js"></script>
+</body>
+</html>

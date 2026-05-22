@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Thompson Arts — Professional portrait artist in Botswana. Charcoal, colour and abstract commissions."/>
+  <title>Thompson Arts — Bringing Portraits to Life</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══════════ SVG SPRITE ═══════════ -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="ico-chevron-l"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></symbol>
+  <symbol id="ico-chevron-r"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></symbol>
+  <symbol id="ico-arrow-r"    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="ico-star"       viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="ico-phone"      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.6 19.79 19.79 0 01.22 2 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.66-.66a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></symbol>
+  <symbol id="ico-mail"       viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+  <symbol id="ico-pin"        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="ico-clock"      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="ico-fb"         viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></symbol>
+  <symbol id="ico-ig"         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+  <symbol id="ico-check"      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="ico-pencil"     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.828 2.828 0 114 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></symbol>
+  <symbol id="ico-palette"    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8z"/></symbol>
+  <symbol id="ico-layers"     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+  <symbol id="ico-frame"      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><rect x="7" y="7" width="10" height="10" rx="1"/></symbol>
+  <symbol id="ico-bulb"       viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0018 8 6 6 0 006 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 018.91 14"/></symbol>
+  <symbol id="ico-box"        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></symbol>
+  <symbol id="ico-x"          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="ico-up"         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></symbol>
+</svg>
+
+<!-- NAV -->
+<nav class="navbar" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Thompson Arts home">
+      <span class="logo-main">THOMPSON<span>.</span></span>
+      <span class="logo-sub">Arts &amp; Portraits</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="pricing.html" class="nav-cta">Order Now</a></li>
+    </ul>
+    <button class="ham" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" role="dialog" aria-label="Navigation">
+  <button class="mob-close" aria-label="Close menu"><svg width="28" height="28"><use href="#ico-x"/></svg></button>
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a>
+  <a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="feedback.html">Feedback</a>
+</div>
+
+<main class="fade-in">
+
+<!-- ═══════════ HERO SLIDER ═══════════ -->
+<section class="hero" aria-label="Featured artworks slider">
+
+  <!-- Slide 1 — Laughing portrait painting -->
+  <div class="slide active" aria-hidden="false">
+    <div class="slide-bg" style="background-image:url('images/portrait-cowboy.png')"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-body"><div class="slide-text">
+      <p class="slide-eye">Est. 2022 · Botswana</p>
+      <h1 class="slide-title">THOMPSON<br>ARTS</h1>
+      <div class="slide-cta">
+        <a href="gallery.html" class="btn btn-primary">View Gallery <svg width="16" height="16"><use href="#ico-arrow-r"/></svg></a>
+        <a href="pricing.html" class="btn btn-ghost">Order Now</a>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- Slide 2 — Colourful abstract face -->
+  <div class="slide" aria-hidden="true">
+    <div class="slide-bg" style="background-image:url('images/abstract-leaves.png')"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-body"><div class="slide-text">
+      <p class="slide-eye">Abstract &amp; Colour</p>
+      <h1 class="slide-title">Colour in<br>Every Face</h1>
+      <div class="slide-cta">
+        <a href="gallery.html" class="btn btn-primary">Explore Gallery <svg width="16" height="16"><use href="#ico-arrow-r"/></svg></a>
+        <a href="pricing.html" class="btn btn-ghost">Commission a Piece</a>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- Slide 3 — Charcoal child with lantern -->
+  <div class="slide" aria-hidden="true">
+    <div class="slide-bg" style="background-image:url('images/char.jpeg');background-position:center"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-body"><div class="slide-text">
+      <p class="slide-eye">Charcoal Portraits</p>
+      <h1 class="slide-title">Art That<br>Speaks</h1>
+      <div class="slide-cta">
+        <a href="gallery.html" class="btn btn-primary">View Charcoal Work <svg width="16" height="16"><use href="#ico-arrow-r"/></svg></a>
+        <a href="contact.html" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- Controls -->
+  <button class="s-arrow prev" aria-label="Previous slide"><svg width="20" height="20"><use href="#ico-chevron-l"/></svg></button>
+  <button class="s-arrow next" aria-label="Next slide"><svg width="20" height="20"><use href="#ico-chevron-r"/></svg></button>
+  <div class="s-dots" role="tablist">
+    <button class="s-dot active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+    <button class="s-dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+    <button class="s-dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+  </div>
+  <div class="s-progress" aria-hidden="true"></div>
+
+
+
+  <!-- Scroll hint -->
+  <div class="scroll-hint" aria-hidden="true">
+    <div class="sh-line"></div><span class="sh-txt">Scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════ FEATURED ARTWORKS ═══════════ -->
+<section class="section featured" aria-label="Featured artworks">
+  <div class="container">
+    <div class="tc" style="margin-bottom:56px">
+      <span class="section-label">Portfolio Highlights</span>
+      <h2 class="section-title">Featured Artworks</h2>
+      <p class="section-sub">A curated selection of commissions showcasing Thompson's breadth and depth.</p>
+    </div>
+    <div class="artwork-grid">
+
+      <article class="art-card">
+        <div class="art-img">
+          <img src="images/painting-laugh.jpg" alt="Expressive oil palette-knife portrait of a laughing woman" loading="lazy"/>
+          <div class="art-overlay"><span class="art-view">View Artwork <svg width="14" height="14"><use href="#ico-arrow-r"/></svg></span></div>
+        </div>
+        <div class="art-info">
+          <div class="art-cat">Painted Portrait</div>
+          <h3 class="art-title">Pure Joy</h3>
+          <p class="art-desc">High-impasto oil palette-knife portrait radiating raw, infectious emotion.</p>
+        </div>
+      </article>
+
+      <article class="art-card">
+        <div class="art-img">
+          <img src="images/painting-colorface.jpg" alt="Colourful abstract face painting — expressionist style" loading="lazy"/>
+          <div class="art-overlay"><span class="art-view">View Artwork <svg width="14" height="14"><use href="#ico-arrow-r"/></svg></span></div>
+        </div>
+        <div class="art-info">
+          <div class="art-cat">Abstract Portrait</div>
+          <h3 class="art-title">Fragments of Identity</h3>
+          <p class="art-desc">Multi-colour expressionist face painted with bold palette-knife strokes.</p>
+        </div>
+      </article>
+
+      <article class="art-card">
+        <div class="art-img">
+          <img src="images/char.jpeg" alt="Charcoal sketch of a child holding a lantern in the dark" loading="lazy"/>
+          <div class="art-overlay"><span class="art-view">View Artwork <svg width="14" height="14"><use href="#ico-arrow-r"/></svg></span></div>
+        </div>
+        <div class="art-info">
+          <div class="art-cat">Charcoal Portrait</div>
+          <h3 class="art-title">Wondering eyes</h3>
+          <p class="art-desc">Deeply emotive charcoal — extraordinary contrast between shadow and glow.</p>
+        </div>
+      </article>
+
+      <article class="art-card">
+        <div class="art-img">
+          <img src="images/charcoal-cowboy.jpg" alt="Charcoal sketch of a weathered man in a cowboy hat" loading="lazy"/>
+          <div class="art-overlay"><span class="art-view">View Artwork <svg width="14" height="14"><use href="#ico-arrow-r"/></svg></span></div>
+        </div>
+        <div class="art-info">
+          <div class="art-cat">Charcoal Portrait</div>
+          <h3 class="art-title">The Wanderer</h3>
+          <p class="art-desc">Loose expressive charcoal study capturing character and quiet resolve.</p>
+        </div>
+      </article>
+
+    </div>
+    <div class="tc" style="margin-top:48px">
+      <a href="gallery.html" class="btn btn-outline">Explore Full Gallery <svg width="16" height="16"><use href="#ico-arrow-r"/></svg></a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ═══════════ PRICING TEASER ═══════════ -->
+<section class="section services" aria-label="Pricing overview">
+  <div class="container">
+    <div class="tc" style="margin-bottom:56px">
+      <span class="section-label">Commission Pricing</span>
+      <h2 class="section-title">Portraits at Every Scale</h2>
+      <p class="section-sub">From intimate A4 pieces to stunning A0 statement works — every portrait hand-drawn with care.</p>
+    </div>
+    <div class="price-tease">
+      <div class="p-card"><div class="p-size">A4</div><div class="p-type">Portrait</div><div class="p-price">P500</div><div class="p-cur">Botswana Pula</div><a href="pricing.html" class="btn btn-outline btn-sm">Order</a></div>
+      <div class="p-card pop"><div class="p-size">A3</div><div class="p-type">Most Popular</div><div class="p-price">P700</div><div class="p-cur">Botswana Pula</div><a href="pricing.html" class="btn btn-primary btn-sm">Order</a></div>
+      <div class="p-card"><div class="p-size">A2</div><div class="p-type">Portrait</div><div class="p-price">P950</div><div class="p-cur">Botswana Pula</div><a href="pricing.html" class="btn btn-outline btn-sm">Order</a></div>
+      <div class="p-card"><div class="p-size">A1</div><div class="p-type">Portrait</div><div class="p-price">P1200</div><div class="p-cur">Botswana Pula</div><a href="pricing.html" class="btn btn-outline btn-sm">Order</a></div>
+      <div class="p-card"><div class="p-size">A0</div><div class="p-type">Portrait</div><div class="p-price">P1500</div><div class="p-cur">Botswana Pula</div><a href="pricing.html" class="btn btn-outline btn-sm">Order</a></div>
+    </div>
+    <div class="tc" style="margin-top:40px">
+      <a href="pricing.html" class="btn btn-primary">View Full Pricing <svg width="16" height="16"><use href="#ico-arrow-r"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ TESTIMONIALS ═══════════ -->
+<section class="section testimonials" aria-label="Client testimonials">
+  <div class="container">
+    <div class="tc" style="margin-bottom:56px">
+      <span class="section-label">Client Stories</span>
+      <h2 class="section-title">What Clients Are Saying</h2>
+      <p class="section-sub">Every portrait is a gift — and our clients share what it means to them.</p>
+    </div>
+    <div class="test-grid">
+      <div class="t-card">
+        <div class="t-stars"><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg></div>
+        <p class="t-text">Thompson captured my mother's spirit perfectly. The charcoal portrait brought tears to the entire family.</p>
+        <div class="t-author"><div class="t-avatar">K</div><div><div class="t-name">Kefilwe Molefe</div><div class="t-role">Gaborone, Botswana</div></div></div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars"><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg></div>
+        <p class="t-text">Ordered an A3 wedding portrait — delivered on time and exceeded every expectation. Absolutely stunning!</p>
+        <div class="t-author"><div class="t-avatar">T</div><div><div class="t-name">Tebogo Sithole</div><div class="t-role">Francistown, Botswana</div></div></div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars"><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg><svg width="15" height="15"><use href="#ico-star"/></svg></div>
+        <p class="t-text">The abstract portrait for our living room is the most talked-about piece we own. Guests always ask who the artist is!</p>
+        <div class="t-author"><div class="t-avatar">L</div><div><div class="t-name">Lesego Phiri</div><div class="t-role">Maun, Botswana</div></div></div>
+      </div>
+    </div>
+    <div class="tc" style="margin-top:48px"><a href="feedback.html" class="btn btn-outline">Leave Your Feedback</a></div>
+  </div>
+</section>
+
+<!-- ═══════════ CTA ═══════════ -->
+<section class="cta-strip" aria-label="Call to action">
+  <div class="container">
+    <h2>Ready to Commission Your Portrait?</h2>
+    <p>Send a photo, choose your size, and let Thompson bring it to life.</p>
+    <div class="cta-row">
+      <a href="pricing.html" class="btn btn-primary">View Pricing &amp; Order <svg width="16" height="16"><use href="#ico-arrow-r"/></svg></a>
+      <a href="contact.html" class="btn btn-ghost">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" aria-label="Site footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="foot-logo-main">THOMPSON<span>.</span></span>
+        <span class="foot-logo-sub">Arts &amp; Portraits</span>
+        <p>Hand-crafted portrait art from Botswana. Charcoal, colour, abstract — every piece made with passion.</p>
+      </div>
+      <div class="foot-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li><li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li><li><a href="feedback.html">Feedback</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Services</h4><ul>
+        <li><a href="gallery.html">Charcoal Portraits</a></li><li><a href="gallery.html">Colour Portraits</a></li>
+        <li><a href="gallery.html">Abstract Art</a></li><li><a href="gallery.html">Canvas Paintings</a></li>
+        <li><a href="pricing.html">Commission a Portrait</a></li>
+      </ul></div>
+      <div class="foot-col"><h4>Connect</h4>
+        <div class="foot-soc">
+          <a href="https://www.facebook.com/Thompsons-ARTs-108137114096878/" target="_blank" rel="noopener noreferrer" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-fb"/></svg> Facebook</a>
+          <a href="https://www.instagram.com/thompson_sandiee" target="_blank" rel="noopener noreferrer" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-ig"/></svg> @thompson_sandiee</a>
+          <a href="tel:+26774730404" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-phone"/></svg> +267 74 730 404</a>
+          <a href="mailto:oreemetsesandiethompson99@gmail.com" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-mail"/></svg> Email Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p class="foot-copy">&copy; 2025 <span>Thompson Arts</span>. All rights reserved.</p>
+      <p class="foot-copy">Crafted with care in Botswana</p>
+    </div>
+  </div>
+</footer>
+
+<button class="btt" aria-label="Back to top"><svg width="20" height="20"><use href="#ico-up"/></svg></button>
+<script src="script.js"></script>
+</body>
+</html>

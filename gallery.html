@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Thompson Arts Gallery — Browse charcoal, colour, abstract and canvas portraits."/>
+  <title>Gallery — Thompson Arts</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="ico-arrow-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="ico-x"       viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="ico-up"      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></symbol>
+  <symbol id="ico-fb"      viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></symbol>
+  <symbol id="ico-ig"      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+  <symbol id="ico-phone"   viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.6 19.79 19.79 0 01.22 2 2 2 0 012.22 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.66-.66a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></symbol>
+  <symbol id="ico-mail"    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+</svg>
+
+<nav class="navbar solid page-nav" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo"><span class="logo-main">THOMPSON<span>.</span></span><span class="logo-sub">Arts &amp; Portraits</span></a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li><li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li><li><a href="feedback.html">Feedback</a></li>
+      <li><a href="pricing.html" class="nav-cta">Order Now</a></li>
+    </ul>
+    <button class="ham" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mob-menu" role="dialog">
+  <button class="mob-close"><svg width="28" height="28"><use href="#ico-x"/></svg></button>
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a>
+  <a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="feedback.html">Feedback</a>
+</div>
+
+<main class="fade-in">
+  <section class="page-hero"><div class="ph-inner">
+    <span class="section-label">Portfolio</span>
+    <h1>The Gallery</h1>
+    <p>Browse Thompson's full portfolio — use the filters to explore by style and medium.</p>
+  </div></section>
+
+  <section class="gal-section" aria-label="Artwork gallery">
+    <div class="container">
+      <div class="gal-filter" role="group" aria-label="Filter by category">
+        <button class="f-btn active" data-filter="all">All Works</button>
+        <button class="f-btn" data-filter="charcoal">Charcoal</button>
+        <button class="f-btn" data-filter="colour">Colour Portraits</button>
+        <button class="f-btn" data-filter="abstract">Abstract</button>
+        <button class="f-btn" data-filter="canvas">Canvas</button>
+      </div>
+
+      <div class="gal-grid" role="list">
+
+        <!-- New images -->
+         <div class="gal-item" data-cat="charcoal" data-title="Light Bearer — Charcoal Portrait" role="listitem" tabindex="0">
+          <img src="images/char.jpeg" alt="Charcoal drawing of a child holding a glowing lantern in darkness" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Charcoal Portrait</div><div class="gal-name">Wondering eyes</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="colour" data-title="Pure Joy — Painted Portrait" role="listitem" tabindex="0">
+          <img src="images/painting-laugh.jpg" alt="Expressive oil palette-knife portrait of a laughing woman" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Painted Portrait</div><div class="gal-name">Pure Joy</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="abstract" data-title="Fragments of Identity — Abstract Portrait" role="listitem" tabindex="0">
+          <img src="images/painting-colorface.jpg" alt="Colourful expressionist abstract face painting" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Abstract Portrait</div><div class="gal-name">Fragments of Identity</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="charcoal" data-title="Light Bearer — Charcoal Portrait" role="listitem" tabindex="0">
+          <img src="images/charcoal-child.jpg" alt="Charcoal drawing of a child holding a glowing lantern in darkness" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Charcoal Portrait</div><div class="gal-name">Light Bearer</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="charcoal" data-title="The Wanderer — Charcoal Portrait" role="listitem" tabindex="0">
+          <img src="images/charcoal-cowboy.jpg" alt="Loose charcoal sketch of a weathered man in a cowboy hat" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Charcoal Portrait</div><div class="gal-name">The Wanderer</div></div>
+        </div>
+
+        <!-- Original images -->
+        <div class="gal-item" data-cat="charcoal" data-title="Radiant Smile — Charcoal Portrait" role="listitem" tabindex="0">
+          <img src="images/portrait-woman.png" alt="Charcoal portrait of a smiling woman with braided hair" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Charcoal Portrait</div><div class="gal-name">Radiant Smile</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="charcoal" data-title="Quiet Strength — Charcoal Portrait" role="listitem" tabindex="0">
+          <img src="images/portrait-man.png" alt="Realistic charcoal portrait of a young man in a suit" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Charcoal Portrait</div><div class="gal-name">Quiet Strength</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="colour" data-title="Soft Winter — Colour Portrait" role="listitem" tabindex="0">
+          <img src="images/portrait-baby.png" alt="Warm colour portrait of a baby in a white winter hat" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Colour Portrait</div><div class="gal-name">Soft Winter</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="canvas" data-title="Riding Into the Wind — Canvas Painting" role="listitem" tabindex="0">
+          <img src="images/portrait-cowboy.png" alt="Colour drawing of a cowboy riding a horse and aiming a rifle" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Canvas Painting</div><div class="gal-name">Riding Into the Wind</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="abstract" data-title="Thorns &amp; Bloom — Abstract Portrait" role="listitem" tabindex="0">
+          <img src="images/abstract-rose.png" alt="Surrealist painting — feminine figure with a rose for a head" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Abstract Portrait</div><div class="gal-name">Thorns &amp; Bloom</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="abstract" data-title="Growth — Abstract Portrait" role="listitem" tabindex="0">
+          <img src="images/abstract-leaves.png" alt="Abstract painting of a figure with green leaves and a split face" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Abstract Portrait</div><div class="gal-name">Growth</div></div>
+        </div>
+
+        <div class="gal-item" data-cat="canvas" data-title="Rooted in Love — Canvas Painting" role="listitem" tabindex="0">
+          <img src="images/abstract-tree.png" alt="Vibrant impasto painting of two figures embracing as a colourful tree" loading="lazy"/>
+          <div class="gal-overlay"><div class="gal-cat">Canvas Painting</div><div class="gal-name">Rooted in Love</div></div>
+        </div>
+
+      </div>
+
+      <div style="margin-top:60px;padding:40px;background:var(--off-white);border-radius:4px;border:1px solid rgba(249,115,22,.15);text-align:center">
+        <span class="section-label">Custom Commission</span>
+        <h2 style="font-size:1.8rem;margin-bottom:12px">Don't See What You're Looking For?</h2>
+        <p style="color:var(--text-muted);margin-bottom:28px;font-family:var(--font-s);font-style:italic;font-size:1.05rem">Every portrait is made to order. Send Thompson a photo and your vision.</p>
+        <a href="pricing.html" class="btn btn-primary">Commission a Portrait <svg width="16" height="16"><use href="#ico-arrow-r"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button id="lb-close" class="lb-close" aria-label="Close"><svg width="28" height="28"><use href="#ico-x"/></svg></button>
+  <img id="lb-img" class="lb-img" src="" alt=""/>
+  <div id="lb-cap" class="lb-cap"></div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand"><span class="foot-logo-main">THOMPSON<span>.</span></span><span class="foot-logo-sub">Arts &amp; Portraits</span><p>Hand-crafted portrait art from Botswana. Every piece made with passion.</p></div>
+      <div class="foot-col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="contact.html">Contact</a></li><li><a href="feedback.html">Feedback</a></li></ul></div>
+      <div class="foot-col"><h4>Services</h4><ul><li><a href="gallery.html">Charcoal Portraits</a></li><li><a href="gallery.html">Colour Portraits</a></li><li><a href="gallery.html">Abstract Art</a></li><li><a href="gallery.html">Canvas Paintings</a></li><li><a href="pricing.html">Commission a Portrait</a></li></ul></div>
+      <div class="foot-col"><h4>Connect</h4><div class="foot-soc">
+        <a href="https://www.facebook.com/Thompsons-ARTs-108137114096878/" target="_blank" rel="noopener noreferrer" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-fb"/></svg> Facebook</a>
+        <a href="https://www.instagram.com/thompson_sandiee" target="_blank" rel="noopener noreferrer" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-ig"/></svg> @thompson_sandiee</a>
+        <a href="tel:+26774730404" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-phone"/></svg> +267 74 730 404</a>
+        <a href="mailto:oreemetsesandiethompson99@gmail.com" class="foot-soc-link"><svg width="15" height="15"><use href="#ico-mail"/></svg> Email Us</a>
+      </div></div>
+    </div>
+    <div class="foot-bottom"><p class="foot-copy">&copy; 2025 <span>Thompson Arts</span>. All rights reserved.</p><p class="foot-copy">Crafted with care in Botswana</p></div>
+  </div>
+</footer>
+<button class="btt" aria-label="Back to top"><svg width="20" height="20"><use href="#ico-up"/></svg></button>
+<script src="script.js"></script>
+</body>
+</html>
